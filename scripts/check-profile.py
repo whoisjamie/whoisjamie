@@ -17,6 +17,8 @@ def check_original_design(readme):
     baseline = baseline.replace(
         'https://github-readme-activity-graph.vercel.app/graph?username=jamie10x&bg_color=0B0F14&color=E6EDF3&line=3DDC84&point=4285F4&area=true&hide_border=true',
         './assets/activity-graph.svg')
+    baseline = re.sub(r'username=jamie10x', 'username=whoisjamie', baseline, flags=re.I)
+    baseline = baseline.replace('jamie10x@github', 'whoisjamie@github')
     original_banner = subprocess.check_output(
         ['git', 'show', '67d07d6:jamie10x-os.svg'], cwd=ROOT)
     assert (ROOT / 'jamie10x-os.svg').read_bytes() == original_banner, 'Original banner changed'

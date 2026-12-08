@@ -25,7 +25,7 @@
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   &nbsp;
-  <a href="https://github.com/Jamie10X">
+  <a href="https://github.com/whoisjamie">
     <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
   </a>
   &nbsp;
@@ -33,15 +33,15 @@
     <img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/>
   </a>
   &nbsp;
-  <img src="https://komarev.com/ghpvc/?username=Jamie10X&color=3DDC84&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views"/>
+  <img src="https://komarev.com/ghpvc/?username=whoisjamie&color=3DDC84&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views"/>
 </div>
 
 ---
 
-## `>_ jamie10x@github`
+## `>_ whoisjamie@github`
 
 ```bash
-jamie10x@github:~$ whoami
+whoisjamie@github:~$ whoami
 Jamshidbek Boynazarov — Software Engineer | Android Developer
 Android-focused engineer building mobile applications and complete software products.
 Primary stack: Kotlin, Java, Jetpack Compose, and modern Android architecture.
@@ -56,7 +56,7 @@ education          → B.Sc. Computer Engineering, Dongseo University · 2021–
                      Busan, South Korea
 languages          → Uzbek · Native | English · Advanced | Russian · Beginner
 
-jamie10x@github:~$ build-modes
+whoisjamie@github:~$ build-modes
 native-android     →  Kotlin, Java, Jetpack Compose, Room, REST APIs, MVVM/MVI
 kotlin-multiplatform → shared mobile business logic and reusable components
 flutter            →  cross-platform mobile apps with Dart & Firebase
@@ -154,7 +154,7 @@ problem-solving    →  algorithms, architecture design, product thinking
 <div align="center">
   <img
     alt="Profile Details"
-    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jamie10x&theme=tokyonight"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=whoisjamie&theme=tokyonight"
   />
 </div>
 
@@ -163,12 +163,12 @@ problem-solving    →  algorithms, architecture design, product thinking
 <div align="center">
   <img
     alt="Repos Per Language"
-    src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=jamie10x&theme=tokyonight"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=whoisjamie&theme=tokyonight"
   />
   &nbsp;&nbsp;
   <img
     alt="Most Commit Language"
-    src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=jamie10x&theme=tokyonight"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=whoisjamie&theme=tokyonight"
   />
 </div>
 
@@ -177,12 +177,12 @@ problem-solving    →  algorithms, architecture design, product thinking
 <div align="center">
   <img
     alt="GitHub Stats"
-    src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=jamie10x&theme=tokyonight"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=whoisjamie&theme=tokyonight"
   />
   &nbsp;&nbsp;
   <img
     alt="Productive Time"
-    src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=jamie10x&theme=tokyonight&utcOffset=5"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=whoisjamie&theme=tokyonight&utcOffset=5"
   />
 </div>
 

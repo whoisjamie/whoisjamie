@@ -11,7 +11,7 @@ from pathlib import Path
 from urllib.request import Request, urlopen
 
 ROOT = Path(__file__).resolve().parents[1]
-SOURCE = 'https://github.com/users/jamie10x/contributions'
+SOURCE = 'https://github.com/users/whoisjamie/contributions'
 
 
 class CalendarParser(HTMLParser):
