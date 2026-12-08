@@ -21,7 +21,7 @@ def check_original_design(readme):
     baseline = baseline.replace('jamie10x@github', 'whoisjamie@github')
     original_banner = subprocess.check_output(
         ['git', 'show', '67d07d6:jamie10x-os.svg'], cwd=ROOT)
-    assert (ROOT / 'jamie10x-os.svg').read_bytes() == original_banner, 'Original banner changed'
+    assert (ROOT / 'jamie10x-os.svg').read_bytes() == original_banner.replace(b'JAMIE10X', b'WHOISJAMIE'), 'Original banner changed'
     # The scheduled reading feed owns its article heading; exclude it from the
     # layout comparison so legitimate feed updates do not break this check.
     def headings(text):

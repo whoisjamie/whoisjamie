@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="400" viewBox="0 0 1600 400" role="img" aria-labelledby="title desc">
-  <title id="title">JAMIE10X OS GitHub profile banner</title>
-  <desc id="desc">A clean cyber terminal developer OS banner for JAMIE10X OS with Android, Kotlin, Compose, Flutter, APIs, and backend systems branding.</desc>
+  <title id="title">WHOISJAMIE OS GitHub profile banner</title>
+  <desc id="desc">A clean cyber terminal developer OS banner for WHOISJAMIE OS with Android, Kotlin, Compose, Flutter, APIs, and backend systems branding.</desc>
 
   <defs>
     <linearGradient id="background" x1="0" y1="0" x2="1600" y2="400" gradientUnits="userSpaceOnUse">
@@ -84,7 +84,7 @@
   <path d="M 1496 306 H 1412" stroke="#3DDC84" stroke-width="1" opacity="0.28"/>
 
   <text x="104" y="86" class="mono" fill="#A8B3BE" font-size="22" font-weight="600" letter-spacing="1.4">
-    JAMIE10X.OS // BUILD: STABLE
+    WHOISJAMIE.OS // BUILD: STABLE
   </text>
 
   <g transform="translate(1364 70)">
@@ -111,10 +111,10 @@
   </g>
 
   <text x="800" y="166" class="ui" text-anchor="middle" fill="#F3F8F5" font-size="78" font-weight="800" letter-spacing="8" filter="url(#title-glow)">
-    JAMIE10X OS
+    WHOISJAMIE OS
   </text>
   <text x="800" y="166" class="ui" text-anchor="middle" fill="none" stroke="#3DDC84" stroke-width="1.25" stroke-opacity="0.72" font-size="78" font-weight="800" letter-spacing="8">
-    JAMIE10X OS
+    WHOISJAMIE OS
   </text>
 
   <text x="800" y="216" class="ui" text-anchor="middle" fill="#D5DEE7" font-size="25" font-weight="500" letter-spacing="0.5">

@@ -64,7 +64,7 @@ def render(days):
     line = ' '.join(f'{x:.2f},{y:.2f}' for x, y in points)
     labels = ', '.join(f'{day.isoformat()}: {count}' for day, count in days)
     svg = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-labelledby="title desc">',
-           '<title id="title">Jamie10X contribution activity</title>',
+           '<title id="title">whoisjamie contribution activity</title>',
            f'<desc id="desc">GitHub contribution counts for the last 31 days. {escape(labels)}</desc>',
            '<rect width="100%" height="100%" rx="6" fill="#0B0F14"/>',
            '<g font-family="Arial, sans-serif" fill="#E6EDF3">',
@@ -85,7 +85,7 @@ def render(days):
 
 
 def main():
-    request = Request(SOURCE, headers={'User-Agent': 'Jamie10X-profile-graph', 'Accept-Language': 'en-US'})
+    request = Request(SOURCE, headers={'User-Agent': 'whoisjamie-profile-graph', 'Accept-Language': 'en-US'})
     with urlopen(request, timeout=30) as response:
         html = response.read().decode('utf-8')
     days = parse_days(html, datetime.now(timezone.utc).date())

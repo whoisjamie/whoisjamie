@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./jamie10x-os.svg" alt="Jamie10X OS" width="100%"/>
+  <img src="./jamie10x-os.svg" alt="WhoIsJamie OS" width="100%"/>
 </div>
 
 <br/>
