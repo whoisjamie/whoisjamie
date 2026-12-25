@@ -29,7 +29,7 @@
     <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
   </a>
   &nbsp;
-  <a href="mailto:jamshidboynzarov0@gmail.com">
+  <a href="mailto:jamshidboynazarov0@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/>
   </a>
   &nbsp;
@@ -217,5 +217,5 @@ problem-solving    →  algorithms, architecture design, product thinking
 
 <div align="center">
   <sub>Open to full-time, remote, freelance, and international opportunities. Open to relocation for the right position.</sub><br/>
-  <sub><a href="https://jamshiddev.uz">Portfolio</a> · <a href="mailto:jamshidboynzarov0@gmail.com">Email</a> · <a href="https://t.me/mr_jamshidbeek">Telegram</a> · Résumé: <a href="./assets/resumes/jamshidbek-boynazarov-resume-en.pdf">English</a> · <a href="./assets/resumes/jamshidbek-boynazarov-resume-uz.pdf">O‘zbekcha</a> · <a href="./assets/resumes/jamshidbek-boynazarov-resume-ru.pdf">Русский</a></sub>
+  <sub><a href="https://jamshiddev.uz">Portfolio</a> · <a href="mailto:jamshidboynazarov0@gmail.com">Email</a> · <a href="https://t.me/mr_jamshidbeek">Telegram</a> · Résumé: <a href="./assets/resumes/jamshidbek-boynazarov-resume-en.pdf">English</a> · <a href="./assets/resumes/jamshidbek-boynazarov-resume-uz.pdf">O‘zbekcha</a> · <a href="./assets/resumes/jamshidbek-boynazarov-resume-ru.pdf">Русский</a></sub>
 </div>
